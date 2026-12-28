@@ -1540,17 +1540,17 @@
     protobufjs "^7.2.5"
     yargs "^17.7.2"
 
-"@hackpsu/api-client@1.0.14":
-  version "1.0.14"
-  resolved "https://us-east4-npm.pkg.dev/hackpsu-408118/npm/@hackpsu/api-client/-/@hackpsu/api-client-1.0.14.tgz#aac10b0b128db676a587854b4dd6e1eb46fff4aa"
-  integrity sha512-j7hnYynsuzei+0EvIrJH2QpYzxX3Szq6CZQ5YwsBkPK/RQHSNWaeBAKeIWMKlqh8Ttdehv6tU8LgSoH7inENkQ==
+"@hackpsu/api-client@1.0.15":
+  version "1.0.15"
+  resolved "https://us-east4-npm.pkg.dev/hackpsu-408118/npm/@hackpsu/api-client/-/@hackpsu/api-client-1.0.15.tgz#06827acca622e37d1015674c1bcfd4c682da7e8f"
+  integrity sha512-UDUv8AL790SZfYvvZIVwXvSd2RIEl1B31x+PFC/DUkLLRXzAYqkf/d40YsUqlOrJlRO/UqzjwKDKOdBj9viF8A==
 
 "@hackpsu/react-sdk@^1.0.10":
-  version "1.0.14"
-  resolved "https://us-east4-npm.pkg.dev/hackpsu-408118/npm/@hackpsu/react-sdk/-/@hackpsu/react-sdk-1.0.14.tgz#85017f4112d7f27d38ee0f890113d5abdc3916ba"
-  integrity sha512-gs1bIqldXCl+LX2q8R5gKP/NeA2kJMyGhd4hZwtGircaFZzqDiLSVNWfE6pIUxP1/gsO5B2/jiEggWiKxgrQxQ==
+  version "1.0.15"
+  resolved "https://us-east4-npm.pkg.dev/hackpsu-408118/npm/@hackpsu/react-sdk/-/@hackpsu/react-sdk-1.0.15.tgz#d049028eed8c775f041e73acfdad2ff5a147884b"
+  integrity sha512-9o6WLUyYXSfhqRDEI03MMabZGNedYoiGk8Aa+KhurJI0VbPSH6BRScRjUPFaYanINprQ41hoWPHj1zQ7AvdqFg==
   dependencies:
-    "@hackpsu/api-client" "1.0.14"
+    "@hackpsu/api-client" "1.0.15"
     firebase "^12.0.0"
     jwt-decode "^4.0.0"
 
